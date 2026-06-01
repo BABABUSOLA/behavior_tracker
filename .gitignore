@@ -1,0 +1,16 @@
+node_modules
+dist
+*.log
+*.local
+.DS_Store
+
+# SQLite database file
+data.db
+data.db-journal
+data.db-wal
+data.db-shm
+server/data.db*
+
+# Environment
+.env
+.env.local
